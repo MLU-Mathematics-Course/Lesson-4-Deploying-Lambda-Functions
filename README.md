@@ -586,5 +586,3 @@ See the LICENSE file for licensing information.
 
 Developed as part of the MLU AWS Bedrock course,
 Lesson 4: Deploying AWS Lambda Functions.
-
-EOFson-4-Deploying-Lambda-Functions
