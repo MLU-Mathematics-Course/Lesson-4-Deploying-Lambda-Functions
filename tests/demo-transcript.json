@@ -1,0 +1,57 @@
+{
+  "jobName": "demo-transcription",
+  "status": "COMPLETED",
+  "results": {
+    "transcripts": [
+      {
+        "transcript": "I would like to reserve a hotel room. The rate is $150 per night. That sounds great. Your reservation is confirmed."
+      }
+    ],
+    "items": [
+      {
+        "type": "pronunciation",
+        "speaker_label": "spk_0",
+        "alternatives": [
+          {"content": "I would like to reserve a hotel room"}
+        ]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{"content": "."}]
+      },
+      {
+        "type": "pronunciation",
+        "speaker_label": "spk_1",
+        "alternatives": [
+          {"content": "The rate is $150 per night"}
+        ]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{"content": "."}]
+      },
+      {
+        "type": "pronunciation",
+        "speaker_label": "spk_0",
+        "alternatives": [
+          {"content": "That sounds great"}
+        ]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{"content": "."}]
+      },
+      {
+        "type": "pronunciation",
+        "speaker_label": "spk_1",
+        "alternatives": [
+          {"content": "Your reservation is confirmed"}
+        ]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{"content": "."}]
+      }
+    ]
+  }
+}
