@@ -1,4 +1,3 @@
-# Lescat > README.md <<'EOF'
 # Event-Driven Conversation Analysis with AWS Lambda and Amazon Bedrock
 
 ## Project Overview
